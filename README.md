@@ -64,7 +64,7 @@ Vite’s relative `base: './'` supports the repository subpath without hard-codi
 - `src/prices.ts`, `src/usePrices.ts`: price access, normalized schema, validation, cache, and React subscription.
 - `src/catalog.ts`, `src/data/`, `src/calculations.ts`: bundled materials/recipes, intermediate routes, and calculations.
 - `public/icons/`: bundled material icons, with original file links in `sources.json`.
-- `public/maps/artisans/`: bundled wiki location maps; original image links are recorded with each artisan.
+- `public/maps/artisans/`: bundled location maps; original wiki image links are recorded with each artisan. Shalgrim’s route from Central Transfer Chamber uses a custom map.
 - `tests/`: deterministic calculation, normalization, cache, and connection-lifecycle coverage.
 
 See [PROJECT.md](PROJECT.md) for scope decisions and [AGENTS.md](AGENTS.md) for contributor working rules. Treat all browser assets and public repository history as public information; never add credentials or private data.

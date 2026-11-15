@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1 — 2026-11-14
+
+- Use Shalgrim Stonehart’s map from Central Transfer Chamber via the Battledepths, clarify his location label, and rank him between Artisan Kristan and Jakatu.
+
 ## 0.3.0 — 2026-11-11
 
 - Open artisan details from craftable rare material icons and names throughout the app.

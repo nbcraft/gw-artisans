@@ -16,7 +16,7 @@ test('all artisans have unique identities, valid campaign and recipe references,
     assert.ok(artisan.materials.length > 0, artisan.name);
     assert.equal(new Set(artisan.materials).size, artisan.materials.length, artisan.name);
     for (const material of artisan.materials) assert.ok(outputs.has(material), `${artisan.name}: ${material}`);
-    assert.match(artisan.mapPath ?? '', /^maps\/artisans\/[a-z-]+\.(?:jpg|png)$/);
+    assert.match(artisan.mapPath ?? '', /^maps\/artisans\/[a-z-]+\.jpg$/);
     assert.ok((await stat(new URL(`../public/${artisan.mapPath}`, import.meta.url))).size > 1000);
   }
   for (const output of outputs) assert.ok(artisansFor(output).length > 0, output);
@@ -37,10 +37,17 @@ test('all 32 convenience ranks cover known artisans with unique positions', () =
   assert.deepEqual(Object.values(convenienceRanks).sort((a, b) => a - b), Array.from({ length: 32 }, (_, i) => i + 1));
 });
 
+test('Shalgrim uses the Central Transfer Chamber route map and retains the original map', async () => {
+  const shalgrim = artisans.find(artisan => artisan.id === 'shalgrim-stonehart')!;
+  assert.equal(shalgrim.location, 'Varajar Fells (from Central Transfer Chamber)');
+  assert.equal(shalgrim.mapPath, 'maps/artisans/shalgrim-stonehart-via-battledepths.jpg');
+  assert.ok((await stat(new URL('../public/maps/artisans/shalgrim-stonehart.jpg', import.meta.url))).size > 1000);
+});
+
 test('all 13 featured choices follow the convenience order', () => {
   const featuredByMaterial: Record<string, string> = {
     damask: 'kainu', linen: 'artisan-daved', silk: 'kainu',
-    'deldrimor-steel': 'crafter-magnor', 'elonian-leather': 'kainu',
+    'deldrimor-steel': 'shalgrim-stonehart', 'elonian-leather': 'kainu',
     leather: 'xue-yi', charcoal: 'xue-yi', parchment: 'xue-yi',
     vellum: 'kainu', spiritwood: 'xue-yi', steel: 'xue-yi', glass: 'xue-yi', ink: 'xue-yi',
   };

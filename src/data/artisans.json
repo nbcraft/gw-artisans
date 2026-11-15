@@ -1,7 +1,7 @@
 {
   "source": "https://wiki.guildwars.com/wiki/Artisan",
   "verifiedOn": "2026-11-11",
-  "verificationNotes": "Recipe availability initially checked against all 32 rows of the official Artisan campaign tables and the 27 accessible individual artisan recipe templates. Initial map sources matched 27 individually checked article map1 fields; infobox checks remain unavailable for Sennat Sen, Yunndae, Jormar, Pakasah, and Larmor. The convenience rankings and archived map revisions for Crafter Torgil and Artisan Orpah were selected on 2026-11-12.",
+  "verificationNotes": "Recipe availability initially checked against all 32 rows of the official Artisan campaign tables and the 27 accessible individual artisan recipe templates. Initial map sources matched 27 individually checked article map1 fields; infobox checks remain unavailable for Sennat Sen, Yunndae, Jormar, Pakasah, and Larmor. The convenience rankings and archived map revisions for Crafter Torgil and Artisan Orpah were selected on 2026-11-12. Shalgrim Stonehart now uses a user-provided route map from Central Transfer Chamber via the Battledepths; the original wiki map remains bundled.",
   "artisans": [
     {
       "id": "artisan-daved",
@@ -545,7 +545,7 @@
       "id": "shalgrim-stonehart",
       "name": "Shalgrim Stonehart",
       "campaign": "Eye of the North",
-      "location": "Varajar Fells",
+      "location": "Varajar Fells (from Central Transfer Chamber)",
       "wikiUrl": "https://wiki.guildwars.com/wiki/Shalgrim_Stonehart",
       "mapUrl": "https://wiki.guildwars.com/images/7/77/Shalgrim_Stonehart_location.jpg",
       "materials": [
@@ -556,7 +556,7 @@
         "deldrimor-steel"
       ],
       "recipeSource": "https://wiki.guildwars.com/wiki/Artisan#Eye_of_the_North",
-      "mapPath": "maps/artisans/shalgrim-stonehart.jpg"
+      "mapPath": "maps/artisans/shalgrim-stonehart-via-battledepths.jpg"
     },
     {
       "id": "shanda-ginkit",
